@@ -3,92 +3,92 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nurse Cath ðŸ’‰ðŸ’˜</title>
+<title>Nurse Cath 💉💘</title>
 
 <style>
 body {
-margin: 0;
-overflow: hidden;
-font-family: 'Comic Sans MS', cursive;
-background: linear-gradient(135deg, #ff9a9e, #fad0c4);
-text-align: center;
-color: white;
-transition: background 1s ease;
+    margin: 0;
+    overflow: hidden;
+    font-family: 'Comic Sans MS', cursive;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    text-align: center;
+    color: white;
+    transition: background 1s ease;
 }
 
 .container {
-padding-top: 60px;
-position: relative;
-z-index: 2;
+    padding-top: 60px;
+    position: relative;
+    z-index: 2;
 }
 
 h1 { font-size: 2.5em; }
 h2 { margin-top: 40px; }
 
 #typing {
-min-height: 60px;
-font-weight: bold;
-padding: 0 20px;
+    min-height: 60px;
+    font-weight: bold;
+    padding: 0 20px;
 }
 
 .counter {
-margin-top: 15px;
-font-size: 1.1em;
+    margin-top: 15px;
+    font-size: 1.1em;
 }
 
 .btn {
-padding: 15px 30px;
-font-size: 1.1em;
-border: none;
-border-radius: 30px;
-cursor: pointer;
-margin: 15px;
-transition: 0.3s;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 15px;
+    transition: 0.3s;
 }
 
 .yes {
-background: white;
-color: #ff4b7d;
+    background: white;
+    color: #ff4b7d;
 }
 
 .yes:hover {
-background: #ffe6ec;
+    background: #ffe6ec;
 }
 
 .no {
-background: #ff4b7d;
-color: white;
-position: absolute;
+    background: #ff4b7d;
+    color: white;
+    position: absolute;
 }
 
 .music-btn {
-position: fixed;
-top: 15px;
-right: 15px;
-background: rgba(255,255,255,0.2);
-border-radius: 20px;
-padding: 8px 15px;
-cursor: pointer;
-backdrop-filter: blur(5px);
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 20px;
+    padding: 8px 15px;
+    cursor: pointer;
+    backdrop-filter: blur(5px);
 }
 
 .heart {
-position: fixed;
-animation: float 6s linear infinite;
+    position: fixed;
+    animation: float 6s linear infinite;
 }
 
 @keyframes float {
-0% { transform: translateY(100vh) scale(0.5); opacity: 1; }
-100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
+    0% { transform: translateY(100vh) scale(0.5); opacity: 1; }
+    100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
 }
 
 .fade-in {
-animation: fadeIn 1s ease-in forwards;
+    animation: fadeIn 1s ease-in forwards;
 }
 
 @keyframes fadeIn {
-from {opacity:0;}
-to {opacity:1;}
+    from {opacity:0;}
+    to {opacity:1;}
 }
 </style>
 </head>
@@ -99,33 +99,33 @@ to {opacity:1;}
 <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_9b5a0d6f6b.mp3" type="audio/mpeg">
 </audio>
 
-<div class="music-btn" onclick="toggleMusic()">ðŸŽµ Play Music</div>
+<div class="music-btn" onclick="toggleMusic()">🎵 Play Music</div>
 
 <div class="container">
-<h1>Nurse Cath ðŸ’‰ðŸ’˜</h1>
+<h1>Nurse Cath 💉💘</h1>
 <div id="typing"></div>
 <div class="counter" id="counter"></div>
 
-<h2>Will you be my Valentine? ðŸ’•</h2>
+<h2>Will you be my Valentine? 💕</h2>
 
-<button class="btn yes" onclick="sayYes()">Yes, obviously ðŸ’–</button>
-<button class="btn no" id="noBtn">No ðŸ˜…</button>
+<button class="btn yes" onclick="sayYes()">Yes, obviously 💖</button>
+<button class="btn no" id="noBtn">No 😅</button>
 
 <br>
-<button class="btn" onclick="secretMessage()">Open Secret ðŸ’Œ</button>
+<button class="btn" onclick="secretMessage()">Open Secret 💌</button>
 </div>
 
 <script>
 
 // Typing effect
-const text = "Since August 24, when we met on OmeTV... we've talked every single day. I think it's medically confirmed â€” I'm diagnosed with missing you ðŸ¥º";
+const text = "Since August 24, when we met on Ome... we've talked every single day. I think it's medically confirmed — I'm diagnosed with missing you 🥺";
 let i = 0;
 function typeWriter() {
-if (i < text.length) {
-document.getElementById("typing").innerHTML += text.charAt(i);
-i++;
-setTimeout(typeWriter, 40);
-}
+    if (i < text.length) {
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeWriter, 40);
+    }
 }
 typeWriter();
 
@@ -133,28 +133,28 @@ typeWriter();
 const startDate = new Date("2025-08-24T00:00:00");
 
 function updateCounter() {
-const now = new Date();
-const diff = now - startDate;
-const days = Math.floor(diff / (1000*60*60*24));
-const hours = Math.floor(diff / (1000*60*60)) % 24;
-const minutes = Math.floor(diff / (1000*60)) % 60;
+    const now = new Date();
+    const diff = now - startDate;
+    const days = Math.floor(diff / (1000*60*60*24));
+    const hours = Math.floor(diff / (1000*60*60)) % 24;
+    const minutes = Math.floor(diff / (1000*60)) % 60;
 
-document.getElementById("counter").innerHTML =
-"We've been talking for ðŸ’– " + days + " days, " + hours + " hours, and " + minutes + " minutes.";
+    document.getElementById("counter").innerHTML =
+    "We've been talking for 💖 " + days + " days, " + hours + " hours, and " + minutes + " minutes.";
 }
 setInterval(updateCounter, 1000);
 updateCounter();
 
 // Floating hearts
 function createHeart() {
-const heart = document.createElement("div");
-heart.className = "heart";
-heart.innerHTML = "ðŸ’–";
-heart.style.left = Math.random() * 100 + "vw";
-heart.style.fontSize = Math.random() * 20 + 15 + "px";
-document.body.appendChild(heart);
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random() * 20 + 15 + "px";
+    document.body.appendChild(heart);
 
-setTimeout(() => heart.remove(), 6000);
+    setTimeout(() => heart.remove(), 6000);
 }
 setInterval(createHeart, 400);
 
@@ -162,12 +162,12 @@ setInterval(createHeart, 400);
 const noBtn = document.getElementById("noBtn");
 
 function moveButton() {
-const btnWidth = noBtn.offsetWidth;
-const btnHeight = noBtn.offsetHeight;
-const x = Math.random() * (window.innerWidth - btnWidth);
-const y = Math.random() * (window.innerHeight - btnHeight);
-noBtn.style.left = x + "px";
-noBtn.style.top = y + "px";
+    const btnWidth = noBtn.offsetWidth;
+    const btnHeight = noBtn.offsetHeight;
+    const x = Math.random() * (window.innerWidth - btnWidth);
+    const y = Math.random() * (window.innerHeight - btnHeight);
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
 }
 
 noBtn.addEventListener("mouseover", moveButton);
@@ -175,35 +175,35 @@ noBtn.addEventListener("touchstart", moveButton);
 
 // Yes magic
 function sayYes() {
-document.body.style.background = "linear-gradient(135deg,#ff4b7d,#ff758c)";
-document.body.innerHTML = `
-<div class="fade-in" style="padding-top:150px;">
-<h1>YAAAAAYYYY ðŸ’•ðŸ’‰</h1>
-<p>Best diagnosis ever.</p>
-<p>You just made my entire year better.</p>
-<div style="font-size:4em;">ðŸ’–ðŸ’–ðŸ’–ðŸ’–ðŸ’–</div>
-</div>`;
-launchConfetti();
+    document.body.style.background = "linear-gradient(135deg,#ff4b7d,#ff758c)";
+    document.body.innerHTML = `
+    <div class="fade-in" style="padding-top:150px;">
+        <h1>YaY hehe💕💉</h1>
+        <p>Best diagnosis ever.</p>
+        <p>You just make my entire day better, everyday.</p>
+        <div style="font-size:4em;">💖💖💖💖💖</div>
+    </div>`;
+    launchConfetti();
 }
 
 // Confetti
 function launchConfetti() {
-for(let i=0;i<100;i++){
-const conf = document.createElement("div");
-conf.innerHTML = "ðŸ’–";
-conf.style.position = "fixed";
-conf.style.left = Math.random()*100+"vw";
-conf.style.top = "-20px";
-conf.style.fontSize = Math.random()*20+10+"px";
-conf.style.animation = "float 4s linear forwards";
-document.body.appendChild(conf);
-setTimeout(()=>conf.remove(),4000);
-}
+    for(let i=0;i<100;i++){
+        const conf = document.createElement("div");
+        conf.innerHTML = "💖";
+        conf.style.position = "fixed";
+        conf.style.left = Math.random()*100+"vw";
+        conf.style.top = "-20px";
+        conf.style.fontSize = Math.random()*20+10+"px";
+        conf.style.animation = "float 4s linear forwards";
+        document.body.appendChild(conf);
+        setTimeout(()=>conf.remove(),4000);
+    }
 }
 
 // Secret letter
 function secretMessage(){
-alert("You deserve effort, intention, and something real. Not just today â€” but every day. ðŸ’Œ");
+    alert("You deserve effort, intention, and something real. Not just today — but every day mwa. 💌");
 }
 
 // Music control
@@ -211,14 +211,14 @@ const music = document.getElementById("bgMusic");
 let playing = false;
 
 function toggleMusic(){
-if(!playing){
-music.play();
-document.querySelector(".music-btn").innerText="ðŸ”‡ Pause Music";
-} else {
-music.pause();
-document.querySelector(".music-btn").innerText="ðŸŽµ Play Music";
-}
-playing=!playing;
+    if(!playing){
+        music.play();
+        document.querySelector(".music-btn").innerText="🔇 Pause Music";
+    } else {
+        music.pause();
+        document.querySelector(".music-btn").innerText="🎵 Play Music";
+    }
+    playing=!playing;
 }
 </script>
 
